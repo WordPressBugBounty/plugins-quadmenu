@@ -1,1 +1,1 @@
-<?php return array('dependencies' => array('hoverIntent', 'jquery'), 'version' => '88220264f0a94d0efde2');
+<?php return array('dependencies' => array('hoverIntent', 'jquery'), 'version' => '6e980a169ce721a856d9');

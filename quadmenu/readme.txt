@@ -4,10 +4,10 @@ Donate link: https://quadmenu.com/
 Tags: menu, megamenu, mega menu, responsive menu, mobile menu
 Requires at least: 4.7
 Requires PHP: 5.6
-Tested up to: 7.1
-Stable tag: 3.3.10
+Tested up to: 7.2
+Stable tag: 3.3.11
 WC requires at least: 4.0
-WC tested up to: 11.3.1
+WC tested up to: 11.4.1
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -114,6 +114,10 @@ QuadMenu has been designed by developers for developers. For them, we have inclu
 [https://quadmenu.com/documentation/installation/](https://quadmenu.com/documentation/installation/)
 
 == Changelog ==
+
+= 3.3.11 =
+* WooCommerce 11.4.1 compatibility
+* WordPress 7.2 compatibility
 
 = 3.3.10 =
 * WooCommerce 11.3.1 compatibility
